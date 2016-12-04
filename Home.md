@@ -95,7 +95,7 @@ bindings = {
 &emsp;&emsp;6.2.如果有，对剩下的字符串进行'|'分割，获得一个过滤器名的数组  
 &emsp;&emsp;&emsp;&emsp;没有, filter就为空  
 &emsp;&emsp;7.返回参数：原属性列表（attr）、绑定的变量名（key）、过滤器名数组（filter）、指令函数（Direvtive[dirname]）、二级指令（argument）、update操作函数（如果是单级指令，则为指令函数；如果是二级指令，则为指令对象下面定义的update函数）  
->>**bindDirective**(将。。。):  
+>>**bindDirective**(将):  
 参数：实例对象（self）、绑定的元素（el）、内部数据集合（bindings)、解析后的单指令对象  
 过程：  
 &emsp;&emsp;0.将元素上的属性移除  
